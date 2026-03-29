@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker ABS @0.2 nozzle",
+    "inherits": "Snapmaker ABS @base",
+    "from": "system",
+    "setting_id": "363717724",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "2"
+    ]
+}

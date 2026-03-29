@@ -10,8 +10,5 @@
     ],
     "pressure_advance": [
         "0.034"
-    ],
-    "compatible_printers": [
-        "Qidi Q2 0.2 nozzle"
     ]
 }

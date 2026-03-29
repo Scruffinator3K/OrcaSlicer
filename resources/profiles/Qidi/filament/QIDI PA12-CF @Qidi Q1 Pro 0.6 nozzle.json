@@ -32,8 +32,5 @@
     ],
     "filament_max_volumetric_speed": [
         "13"
-    ],
-    "compatible_printers": [
-        "Qidi Q1 Pro 0.6 nozzle"
     ]
 }

@@ -4,6 +4,5 @@
     "inherits": "NIT PLA @base",
     "from": "system",
     "setting_id": "PLA01_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

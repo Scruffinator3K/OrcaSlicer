@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual PLA Matte",
+    "inherits": "Snapmaker Dual PLA Matte @base",
+    "from": "system",
+    "setting_id": "3959402964",
+    "instantiation": "true"
+}

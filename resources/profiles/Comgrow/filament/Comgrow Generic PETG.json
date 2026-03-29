@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Comgrow Generic PETG",
     "inherits": "fdm_filament_pet",
@@ -47,10 +47,5 @@
     ],
     "filament_start_gcode": [
         "; filament start gcode\n"
-    ],
-    "compatible_printers": [
-        "Comgrow T500 0.4 nozzle",
-        "Comgrow T500 0.6 nozzle",
-        "Comgrow T500 0.8 nozzle"
     ]
 }

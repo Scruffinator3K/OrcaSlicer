@@ -22,9 +22,6 @@
     "filament_settings_id": [
         "Flashforge PLA Sparkle @FF G4 0.25 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 0.25 nozzle"
-    ],
     "hot_plate_temp": [
         "55"
     ],

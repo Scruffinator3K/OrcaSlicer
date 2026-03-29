@@ -7,8 +7,5 @@
     "instantiation": "true",
     "nozzle_temperature": [
         "220"
-    ],
-    "compatible_printers": [
-        "Qidi Q2 0.8 nozzle"
     ]
 }

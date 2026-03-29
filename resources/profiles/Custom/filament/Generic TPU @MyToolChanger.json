@@ -9,11 +9,5 @@
     "instantiation": "true",
     "filament_max_volumetric_speed": [
         "3.2"
-    ],
-    "compatible_printers": [
-        "MyToolChanger 0.4 nozzle",
-        "MyToolChanger 0.2 nozzle",
-        "MyToolChanger 0.6 nozzle",
-        "MyToolChanger 0.8 nozzle"
     ]
 }

@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual Breakaway",
+    "inherits": "Snapmaker Dual Breakaway @base",
+    "from": "system",
+    "setting_id": "1762361484",
+    "instantiation": "true"
+}

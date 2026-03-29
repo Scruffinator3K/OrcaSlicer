@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker J1 PLA Metal",
+    "inherits": "Snapmaker J1 PLA Metal @base",
+    "from": "system",
+    "setting_id": "1744865289",
+    "instantiation": "true"
+}

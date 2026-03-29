@@ -4,6 +4,5 @@
     "inherits": "Bambu PLA Wood @base",
     "from": "system",
     "setting_id": "OGFSA16_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

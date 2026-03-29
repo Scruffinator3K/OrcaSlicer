@@ -4,6 +4,5 @@
     "inherits": "Fiberon PETG-rCF @base",
     "from": "system",
     "setting_id": "OGFSL55_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

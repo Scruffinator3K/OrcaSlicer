@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA Eco @Dual 0.8 nozzle",
+  "setting_id": "1134628044",
+  "inherits": "Snapmaker PLA Eco @Dual base",
+  "slow_down_min_speed": [
+    "20"
+  ]
+}

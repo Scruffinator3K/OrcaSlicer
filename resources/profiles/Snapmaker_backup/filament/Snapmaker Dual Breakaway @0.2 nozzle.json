@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual Breakaway @0.2 nozzle",
+    "inherits": "Snapmaker Dual Breakaway @base",
+    "from": "system",
+    "setting_id": "98433967",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "1.4"
+    ]
+}

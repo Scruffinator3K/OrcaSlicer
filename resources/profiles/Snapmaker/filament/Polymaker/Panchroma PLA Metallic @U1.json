@@ -1,13 +1,10 @@
-{
+﻿{
     "type": "filament",
     "name": "Panchroma PLA Metallic @U1",
     "inherits": "Panchroma PLA Metallic @U1 base",
     "from": "system",
     "setting_id": "GFSPM012_00",
     "instantiation": "true",
-    "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
-    ],
     "fan_max_speed": [
         "100"
     ],

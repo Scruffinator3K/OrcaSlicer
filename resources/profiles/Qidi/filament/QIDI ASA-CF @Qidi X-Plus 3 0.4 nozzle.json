@@ -6,6 +6,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "QIDI ASA-CF",
-    "during_print_exhaust_fan_speed": ["40"],
-	"compatible_printers": ["Qidi X-Plus 3 0.4 nozzle"]
+    "during_print_exhaust_fan_speed": [
+        "40"
+    ]
 }

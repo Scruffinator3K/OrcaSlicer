@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PETG @Dual 0.2 nozzle",
+  "setting_id": "2935726097",
+  "inherits": "Snapmaker PETG @Dual base",
+  "filament_max_volumetric_speed": [
+    "1.6"
+  ]
+}

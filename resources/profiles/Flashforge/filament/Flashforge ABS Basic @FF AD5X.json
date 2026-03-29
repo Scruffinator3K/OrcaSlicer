@@ -26,9 +26,6 @@
     "filament_settings_id": [
         "Flashforge ABS Basic @FF AD5X"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.4 nozzle"
-    ],
     "hot_plate_temp": [
         "100"
     ],

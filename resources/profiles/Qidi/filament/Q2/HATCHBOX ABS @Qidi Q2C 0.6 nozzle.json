@@ -5,7 +5,10 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "HATCHBOX ABS@Q2C-Series",
-    "nozzle_temperature": ["250"],
-    "pressure_advance": ["0.014"],
-	"compatible_printers": ["Qidi Q2C 0.6 nozzle"]
+    "nozzle_temperature": [
+        "250"
+    ],
+    "pressure_advance": [
+        "0.014"
+    ]
 }

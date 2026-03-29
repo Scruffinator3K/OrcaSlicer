@@ -26,8 +26,5 @@
     ],
     "filament_retraction_length": [
         "0.8"
-    ],
-    "compatible_printers": [
-        "FlyingBear S1 0.4 nozzle"
     ]
 }

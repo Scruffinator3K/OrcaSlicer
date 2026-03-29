@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Comgrow T300 PLA",
     "inherits": "Comgrow Generic PLA",
@@ -17,9 +17,6 @@
     ],
     "full_fan_speed_layer": [
         "3"
-    ],
-    "compatible_printers": [
-        "Comgrow T300 0.4 nozzle"
     ],
     "fan_min_speed": [
         "60"

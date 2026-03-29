@@ -15,10 +15,6 @@
     "filament_type": [
         "PET-GF"
     ],
-    "compatible_printers": [
-        "Flashforge Guider 3 Ultra 0.4 Nozzle",
-        "Flashforge Guider 2s 0.4 nozzle"
-    ],
     "slow_down_layer_time": [
         "10"
     ],

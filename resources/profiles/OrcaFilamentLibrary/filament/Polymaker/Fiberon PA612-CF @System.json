@@ -4,6 +4,5 @@
     "inherits": "Fiberon PA612-CF @base",
     "from": "system",
     "setting_id": "OGFSL53_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

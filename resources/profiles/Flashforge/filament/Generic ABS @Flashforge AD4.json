@@ -57,11 +57,6 @@
     "hot_plate_temp": [
         "105"
     ],
-    "compatible_printers": [
-        "Flashforge Adventurer 4 Series 0.3 Nozzle",
-        "Flashforge Adventurer 4 Series 0.4 Nozzle",
-        "Flashforge Adventurer 4 Series 0.6 Nozzle"
-    ],
     "filament_vendor": [
         "Generic"
     ]

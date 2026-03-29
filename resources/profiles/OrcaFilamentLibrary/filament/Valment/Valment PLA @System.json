@@ -4,6 +4,5 @@
     "inherits": "Valment PLA @base",
     "from": "system",
     "setting_id": "VLMNT_01",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

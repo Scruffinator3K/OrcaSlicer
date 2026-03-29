@@ -1,0 +1,17 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA Matte",
+  "setting_id": "30163162141",
+  "inherits": "Snapmaker PLA Matte @base",
+  "filament_flow_ratio": [
+      "1.08"
+  ],
+  "pressure_advance": [
+      "0.055"
+  ],
+  "slow_down_layer_time": [
+      "16"
+  ]
+}

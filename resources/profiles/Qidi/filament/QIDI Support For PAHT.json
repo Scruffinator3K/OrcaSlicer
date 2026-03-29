@@ -71,8 +71,5 @@
     ],
     "nozzle_temperature_range_high": [
         "280"
-    ],
-    "compatible_printers": [
-        "Qidi X-CF Pro 0.4 nozzle"
     ]
 }

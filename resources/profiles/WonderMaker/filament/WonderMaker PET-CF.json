@@ -89,13 +89,5 @@
     ],
     "filament_multitool_ramming": [
         "1"
-    ],
-    "compatible_printers": [
-        "WonderMaker ZR 0.4 nozzle",
-        "WonderMaker ZR 0.6 nozzle",
-        "WonderMaker ZR 0.8 nozzle",
-        "WonderMaker ZR Ultra 0.4 nozzle",
-        "WonderMaker ZR Ultra 0.6 nozzle",
-        "WonderMaker ZR Ultra 0.8 nozzle"
     ]
 }

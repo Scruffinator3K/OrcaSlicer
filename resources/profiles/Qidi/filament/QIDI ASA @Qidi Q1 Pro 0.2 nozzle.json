@@ -32,8 +32,5 @@
     ],
     "during_print_exhaust_fan_speed": [
         "0"
-    ],
-    "compatible_printers": [
-        "Qidi Q1 Pro 0.2 nozzle"
     ]
 }

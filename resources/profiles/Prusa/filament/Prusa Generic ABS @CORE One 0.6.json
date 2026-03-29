@@ -5,8 +5,5 @@
     "from": "system",
     "setting_id": "GFSA04",
     "filament_id": "Prusa Generic ABS @CORE One 0.6",
-    "instantiation": "true",
-    "compatible_printers": [
-        "Prusa CORE One 0.6 nozzle"
-    ]
+    "instantiation": "true"
 }

@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol Zero PLA Basic HS Nozzle",
     "inherits": "Generic PLA @System",
@@ -14,9 +14,6 @@
     ],
     "enable_pressure_advance": "1",
     "pressure_advance": "0.03",
-    "compatible_printers": [
-        "Sovol Zero 0.4 nozzle"
-    ],
     "nozzle_temperature_initial_layer": [
         "245"
     ],

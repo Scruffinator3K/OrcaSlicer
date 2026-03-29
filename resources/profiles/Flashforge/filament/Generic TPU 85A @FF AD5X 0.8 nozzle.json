@@ -26,9 +26,6 @@
     "filament_settings_id": [
         "Generic TPU 85A @FF AD5X 0.8 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.8 nozzle"
-    ],
     "nozzle_temperature": [
         "220"
     ],

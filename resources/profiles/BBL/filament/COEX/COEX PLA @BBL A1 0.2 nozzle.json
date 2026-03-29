@@ -19,8 +19,5 @@
     ],
     "slow_down_layer_time": [
         "8"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.2 nozzle"
     ]
 }

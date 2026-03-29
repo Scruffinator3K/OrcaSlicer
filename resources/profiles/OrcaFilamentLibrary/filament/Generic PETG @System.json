@@ -6,6 +6,5 @@
     "from": "system",
     "setting_id": "OGFSA04",
     "filament_id": "OGFG99",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

@@ -182,6 +182,5 @@
     ],
     "filament_end_gcode": [
         "; filament end gcode\n"
-    ],
-    "compatible_printers": []
+    ]
 }

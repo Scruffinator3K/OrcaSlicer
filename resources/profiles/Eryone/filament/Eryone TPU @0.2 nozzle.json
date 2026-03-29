@@ -4,9 +4,6 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "Eryone TPU",
-    "compatible_printers": [
-        "Thinker X400 0.2 nozzle"
-    ],
     "filament_max_volumetric_speed": [
         "2"
     ],

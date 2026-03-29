@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA-CF @Dual",
+  "setting_id": "3589359438",
+  "inherits": "Snapmaker PLA-CF @Dual base"
+}

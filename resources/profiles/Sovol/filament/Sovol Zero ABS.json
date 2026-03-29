@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol Zero ABS",
     "inherits": "Generic ABS @System",
@@ -71,8 +71,5 @@
     ],
     "additional_cooling_fan_speed": [
         "0"
-    ],
-    "compatible_printers": [
-        "Sovol Zero 0.4 nozzle"
     ]
 }

@@ -150,7 +150,6 @@
     "textured_plate_temp_initial_layer": [
         "60"
     ],
-    "compatible_printers": [],
     "filament_start_gcode": [
         "; Filament start gcode\n"
     ],

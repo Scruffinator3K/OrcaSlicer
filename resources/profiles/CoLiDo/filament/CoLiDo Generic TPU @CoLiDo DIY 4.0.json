@@ -35,8 +35,5 @@
     ],
     "textured_plate_temp_initial_layer": [
         "45"
-    ],
-    "compatible_printers": [
-        "CoLiDo DIY 4.0 0.4 nozzle"
     ]
 }

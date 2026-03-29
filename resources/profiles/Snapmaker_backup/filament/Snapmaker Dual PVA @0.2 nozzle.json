@@ -1,0 +1,17 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual PVA @0.2 nozzle",
+    "inherits": "Snapmaker Dual PVA @base",
+    "from": "system",
+    "setting_id": "3656018400",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "1.4"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "220"
+    ],
+    "nozzle_temperature": [
+        "220"
+    ]
+}

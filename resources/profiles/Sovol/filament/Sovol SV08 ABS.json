@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol SV08 ABS",
     "inherits": "Generic ABS @System",
@@ -68,11 +68,5 @@
     ],
     "during_print_exhaust_fan_speed": [
         "100"
-    ],
-    "compatible_printers": [
-        "Sovol SV08 0.2 nozzle",
-        "Sovol SV08 0.4 nozzle",
-        "Sovol SV08 0.6 nozzle",
-        "Sovol SV08 0.8 nozzle"
     ]
 }

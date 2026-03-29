@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker ABS @J1",
+  "setting_id": "3810006449",
+  "inherits": "Snapmaker ABS @J1 base"
+}

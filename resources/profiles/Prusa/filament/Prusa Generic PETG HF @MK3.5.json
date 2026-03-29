@@ -56,8 +56,5 @@
     ],
     "pressure_advance": [
         "0.052"
-    ],
-    "compatible_printers": [
-        "Prusa MK3.5 0.4 nozzle"
     ]
 }

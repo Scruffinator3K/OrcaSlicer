@@ -4,6 +4,5 @@
     "inherits": "SUNLU Wood PLA @base",
     "from": "system",
     "setting_id": "OSNLS07",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

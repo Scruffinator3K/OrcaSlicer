@@ -20,9 +20,6 @@
     "filament_settings_id": [
         "Flashforge PLA Sparkle @FF AD5X 0.6 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.6 nozzle"
-    ],
     "hot_plate_temp": [
         "60"
     ],

@@ -25,9 +25,6 @@
     "additional_cooling_fan_speed": [
         "50"
     ],
-    "compatible_printers": [
-        "Artillery M1 Pro 0.4 nozzle"
-    ],
     "filament_retraction_length": [
         "0.4"
     ],

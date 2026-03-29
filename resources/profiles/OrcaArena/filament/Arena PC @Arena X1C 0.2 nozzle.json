@@ -10,8 +10,5 @@
     ],
     "nozzle_temperature": [
         "260"
-    ],
-    "compatible_printers": [
-        "Orca Arena X1 Carbon 0.2 nozzle"
     ]
 }

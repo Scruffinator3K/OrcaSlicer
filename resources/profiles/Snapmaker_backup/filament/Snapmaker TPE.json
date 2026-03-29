@@ -1,0 +1,38 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker TPE",
+    "inherits": "Snapmaker TPU @base",
+    "from": "system",
+    "setting_id": "2302237917",
+    "instantiation": "true",
+    "hot_plate_temp": [
+        "45"
+    ],
+    "overhang_fan_speed": [
+        "100"
+    ],
+    "filament_density": [
+        "1.22"
+    ],
+    "filament_max_volumetric_speed": [
+        "7.2"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "240"
+    ],
+    "nozzle_temperature": [
+        "240"
+    ],
+    "fan_max_speed": [
+        "100"
+    ],
+    "fan_min_speed": [
+        "100"
+    ],
+    "default_filament_colour": [
+        ""
+    ],
+    "filament_notes": [
+        "eSUN eLastic TPE-83A\n"
+    ]
+}

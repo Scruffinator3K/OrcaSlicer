@@ -41,8 +41,5 @@
     ],
     "filament_start_gcode": [
         "; filament start gcode\n"
-    ],
-    "compatible_printers": [
-        ""
     ]
 }

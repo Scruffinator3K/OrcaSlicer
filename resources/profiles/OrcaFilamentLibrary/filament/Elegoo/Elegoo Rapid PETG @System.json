@@ -4,6 +4,5 @@
     "inherits": "Elegoo Rapid PETG @base",
     "from": "system",
     "setting_id": "OGFSE01_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

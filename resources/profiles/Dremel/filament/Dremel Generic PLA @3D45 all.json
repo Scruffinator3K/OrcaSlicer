@@ -25,8 +25,5 @@
     ],
     "nozzle_temperature_initial_layer": [
         "200"
-    ],
-    "compatible_printers": [
-        "Dremel 3D45 0.4 nozzle"
     ]
 }

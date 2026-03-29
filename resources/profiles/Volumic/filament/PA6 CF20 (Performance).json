@@ -6,7 +6,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "fdm_filament_pa",
-	"filament_flow_ratio": [
+    "filament_flow_ratio": [
         "0.96"
     ],
     "nozzle_temperature": [
@@ -34,29 +34,12 @@
         "0"
     ],
     "filament_max_volumetric_speed": [
-      "36"
+        "36"
     ],
     "filament_density": [
         "1.14"
     ],
     "filament_type": [
         "PA6-CF"
-    ],
-    "compatible_printers": [
-	  "EXO42 Performance (0.4 nozzle)",
-	  "EXO65 Performance (0.4 nozzle)",
-	  "EXO65 Performance (0.6 nozzle)",
-	  "EXO65 Performance (0.8 nozzle)",
-	  "SH65 Performance (0.4 nozzle)",
-	  "EXO42 IDRE (0.4 nozzle)",
-	  "EXO42 IDRE COPY MODE (0.4 nozzle)",
-	  "EXO42 IDRE MIRROR MODE (0.4 nozzle)",
-	  "EXO65 IDRE (0.4 nozzle)",
-	  "EXO65 IDRE COPY MODE (0.4 nozzle)",
-	  "EXO65 IDRE MIRROR MODE (0.4 nozzle)",
-	  "SH65 IDRE (0.4 nozzle)",
-	  "SH65 IDRE COPY MODE (0.4 nozzle)",
-	  "SH65 IDRE MIRROR MODE (0.4 nozzle)",
-	  "VS30SC2 Performance (0.4 nozzle)"
     ]
 }

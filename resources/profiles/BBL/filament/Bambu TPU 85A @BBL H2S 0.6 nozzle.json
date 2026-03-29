@@ -156,9 +156,6 @@
         "12.4717 -2.8601 9.7830 2.9503 3.9235 -1.8644",
         "12.4717 -2.8601 9.7830 2.9503 3.9235 -1.8644"
     ],
-    "compatible_printers": [
-        "Bambu Lab H2S 0.6 nozzle"
-    ],
     "filament_start_gcode": [
         "; filament start gcode\n"
     ],

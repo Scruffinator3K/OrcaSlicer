@@ -5,7 +5,10 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "QIDI PETG Basic@Q2C-Series",
-    "filament_max_volumetric_speed": ["1"],
-    "pressure_advance": ["0.054"],
-	"compatible_printers": ["Qidi Q2C 0.2 nozzle"]
+    "filament_max_volumetric_speed": [
+        "1"
+    ],
+    "pressure_advance": [
+        "0.054"
+    ]
 }

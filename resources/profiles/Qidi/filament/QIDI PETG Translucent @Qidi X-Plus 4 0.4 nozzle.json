@@ -17,8 +17,5 @@
     ],
     "pressure_advance": [
         "0.054"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.4 nozzle"
     ]
 }

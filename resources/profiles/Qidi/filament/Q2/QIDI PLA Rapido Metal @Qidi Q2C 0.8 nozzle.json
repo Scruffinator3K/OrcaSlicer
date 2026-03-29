@@ -5,6 +5,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "QIDI PLA Rapido Metal@Q2C-Series",
-    "pressure_advance": ["0.01"],
-	"compatible_printers": ["Qidi Q2C 0.8 nozzle"]
+    "pressure_advance": [
+        "0.01"
+    ]
 }

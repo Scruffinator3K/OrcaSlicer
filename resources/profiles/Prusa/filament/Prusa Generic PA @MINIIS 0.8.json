@@ -22,8 +22,5 @@
     ],
     "filament_max_volumetric_speed": [
         "8"
-    ],
-    "compatible_printers": [
-        "Prusa MINIIS 0.8 nozzle"
     ]
 }

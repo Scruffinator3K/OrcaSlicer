@@ -1,13 +1,10 @@
-{
+﻿{
     "type": "filament",
     "name": "Snapmaker J1 ABS Benchy",
     "inherits": "Snapmaker J1 ABS @base",
     "from": "system",
     "setting_id": "356879727",
     "instantiation": "true",
-    "compatible_printers": [
-        "Snapmaker J1 (0.4 nozzle)"
-    ],
     "compatible_prints": [
         "0.25 Benchy @Snapmaker J1 (0.4 nozzle)"
     ],

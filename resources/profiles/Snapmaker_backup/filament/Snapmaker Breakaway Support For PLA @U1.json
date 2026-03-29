@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Breakaway Support For PLA @U1",
+    "inherits": "Snapmaker Breakaway Support @base",
+    "from": "system",
+    "setting_id": "41460000000",
+    "instantiation": "true",
+    "filament_type": [
+        "PLA"
+    ]
+}

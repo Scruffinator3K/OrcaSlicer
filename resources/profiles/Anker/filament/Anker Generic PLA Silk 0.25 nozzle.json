@@ -7,10 +7,5 @@
     "instantiation": "true",
     "filament_max_volumetric_speed": [
         "3"
-    ],
-    "compatible_printers": [
-        "Anker M5 0.25 nozzle",
-        "Anker M5 All-Metal 0.25 nozzle",
-        "Anker M5C 0.25 nozzle"
     ]
 }

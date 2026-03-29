@@ -19,9 +19,5 @@
     ],
     "filament_max_volumetric_speed": [
         "12"
-    ],
-    "compatible_printers": [
-        "Flashforge Adventurer 3 Series 0.4 Nozzle",
-        "Flashforge Adventurer 3 Series 0.6 Nozzle"
     ]
 }

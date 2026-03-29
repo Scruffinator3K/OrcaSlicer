@@ -18,7 +18,7 @@
     "filament_max_volumetric_speed": [
         "21"
     ],
-    "filament_vendor": [    
+    "filament_vendor": [
         "Afinia"
     ],
     "filament_long_retractions_when_cut": [
@@ -26,9 +26,5 @@
     ],
     "filament_retraction_distances_when_cut": [
         "18"
-    ],
-    "compatible_printers": [
-        "Afinia H400 Pro 0.4 nozzle",
-        "Afinia H400 Pro 0.6 nozzle"
     ]
 }

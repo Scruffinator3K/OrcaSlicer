@@ -32,11 +32,5 @@
     ],
     "textured_plate_temp_initial_layer": [
         "65"
-    ],
-    "compatible_printers": [
-        "Elegoo OrangeStorm Giga 0.4 nozzle",
-        "Elegoo OrangeStorm Giga 0.6 nozzle",
-        "Elegoo OrangeStorm Giga 0.8 nozzle",
-        "Elegoo OrangeStorm Giga 1.0 nozzle"
     ]
 }

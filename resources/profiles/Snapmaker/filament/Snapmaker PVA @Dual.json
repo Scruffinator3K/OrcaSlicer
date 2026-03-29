@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PVA @Dual",
+  "setting_id": "4145213908",
+  "inherits": "Snapmaker PVA @Dual base"
+}

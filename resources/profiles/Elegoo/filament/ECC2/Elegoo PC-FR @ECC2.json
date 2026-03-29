@@ -27,15 +27,9 @@
         "40"
     ],
     "filament_density": [
-		"1.1"
-	],
+        "1.1"
+    ],
     "filament_max_volumetric_speed": [
         "18"
-    ],
-    "compatible_printers": [
-        "Elegoo Centauri Carbon 2 0.4 nozzle",
-        "Elegoo Centauri Carbon 2 0.6 nozzle",
-        "Elegoo Centauri Carbon 2 0.8 nozzle"
     ]
 }
-  

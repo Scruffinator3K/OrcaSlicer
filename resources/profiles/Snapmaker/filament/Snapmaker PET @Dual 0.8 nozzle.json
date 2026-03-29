@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PET @Dual 0.8 nozzle",
+  "setting_id": "145337790",
+  "inherits": "Snapmaker PET @Dual base"
+}

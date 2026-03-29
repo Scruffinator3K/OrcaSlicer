@@ -1,13 +1,10 @@
-{
+﻿{
     "type": "filament",
     "name": "Panchroma PLA Silk @U1",
     "inherits": "Panchroma PLA Silk @U1 base",
     "from": "system",
     "setting_id": "GFSPM004_00",
     "instantiation": "true",
-    "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
-    ],
     "fan_max_speed": [
         "100"
     ],

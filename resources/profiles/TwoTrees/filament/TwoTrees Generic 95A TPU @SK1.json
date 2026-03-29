@@ -6,9 +6,6 @@
     "setting_id": "GFSU99",
     "filament_id": "GFU99",
     "instantiation": "true",
-    "compatible_printers": [
-        "TwoTrees SK1 0.4 nozzle"
-    ],
     "fan_cooling_layer_time": "60",
     "fan_max_speed": "100",
     "fan_min_speed": "35",

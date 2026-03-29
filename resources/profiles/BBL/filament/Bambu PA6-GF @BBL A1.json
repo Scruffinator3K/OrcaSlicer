@@ -13,10 +13,5 @@
     ],
     "nozzle_temperature_initial_layer": [
         "265"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.4 nozzle",
-        "Bambu Lab A1 0.6 nozzle",
-        "Bambu Lab A1 0.8 nozzle"
     ]
 }

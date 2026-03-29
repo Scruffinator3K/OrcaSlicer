@@ -41,9 +41,5 @@
     ],
     "temperature_vitrification": [
         "340"
-    ],
-    "compatible_printers": [
-        "MM hj SK 0.4 nozzle",
-        "MM BoneKing 0.4 nozzle"
     ]
 }

@@ -59,8 +59,5 @@
     ],
     "dont_slow_down_outer_wall": [
         "1"
-    ],
-    "compatible_printers": [
-        "FLSun T1 0.4 nozzle"
     ]
 }

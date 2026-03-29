@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "filament_id": "GFL99",
     "setting_id": "GFSA04",
@@ -63,10 +63,5 @@
     "during_print_exhaust_fan_speed": [
         "50"
     ],
-    "additional_cooling_fan_speed":["0"],
-    "compatible_printers": [
-        "Sovol SV08 MAX 0.4 nozzle",
-        "Sovol SV08 MAX 0.6 nozzle",
-        "Sovol SV08 MAX 0.8 nozzle"
-    ]
+    "additional_cooling_fan_speed":["0"]
 }

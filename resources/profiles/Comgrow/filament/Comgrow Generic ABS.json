@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Comgrow Generic ABS",
     "inherits": "fdm_filament_abs",
@@ -14,10 +14,5 @@
     ],
     "filament_retraction_length": [
         "0.5"
-    ],
-    "compatible_printers": [
-        "Comgrow T500 0.4 nozzle",
-        "Comgrow T500 0.6 nozzle",
-        "Comgrow T500 0.8 nozzle"
     ]
 }

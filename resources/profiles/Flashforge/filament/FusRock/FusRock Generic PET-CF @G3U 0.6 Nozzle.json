@@ -6,9 +6,6 @@
     "setting_id": "GFSA04",
     "filament_id": "GFB99",
     "instantiation": "true",
-    "compatible_printers": [
-        "Flashforge Guider 3 Ultra 0.6 Nozzle"
-    ],
     "additional_cooling_fan_speed": [
         "0"
     ],

@@ -49,9 +49,6 @@
     "filament_type": [
         "PET-CF"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.4 nozzle"
-    ],
     "hot_plate_temp": [
         "80"
     ],

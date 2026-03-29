@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual PLA Silk @0.2 nozzle",
+    "inherits": "Snapmaker Dual PLA Silk @base",
+    "from": "system",
+    "setting_id": "965040007",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "2"
+    ]
+}

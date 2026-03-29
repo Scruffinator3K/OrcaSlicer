@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA-CF @Dual 0.8 nozzle",
+  "setting_id": "154056642",
+  "inherits": "Snapmaker PLA-CF @Dual base",
+  "filament_max_volumetric_speed": [
+    "12.8"
+  ]
+}

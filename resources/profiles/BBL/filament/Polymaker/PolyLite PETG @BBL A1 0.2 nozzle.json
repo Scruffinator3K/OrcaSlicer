@@ -22,8 +22,5 @@
     ],
     "textured_plate_temp_initial_layer": [
         "80"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.2 nozzle"
     ]
 }

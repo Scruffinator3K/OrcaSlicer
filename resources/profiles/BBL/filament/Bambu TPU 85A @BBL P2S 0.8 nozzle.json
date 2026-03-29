@@ -159,9 +159,6 @@
         "0 0 0 0 0 0",
         "0 0 0 0 0 0"
     ],
-    "compatible_printers": [
-        "Bambu Lab P2S 0.8 nozzle"
-    ],
     "filament_start_gcode": [
         "; filament start gcode\n"
     ]

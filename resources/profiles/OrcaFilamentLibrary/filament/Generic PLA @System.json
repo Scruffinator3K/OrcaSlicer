@@ -5,6 +5,5 @@
     "inherits": "fdm_filament_pla",
     "from": "system",
     "setting_id": "OGFSA04",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

@@ -4,6 +4,5 @@
     "inherits": "eSUN PLA-Matte @base",
     "from": "system",
     "setting_id": "OGFSL05_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

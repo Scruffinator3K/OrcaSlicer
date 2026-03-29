@@ -4,6 +4,5 @@
     "inherits": "eSUN PLA+ @base",
     "from": "system",
     "setting_id": "OGFSL03_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

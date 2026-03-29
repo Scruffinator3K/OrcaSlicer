@@ -4,6 +4,5 @@
     "inherits": "FDplast SBS @base",
     "from": "system",
     "setting_id": "SBS01_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

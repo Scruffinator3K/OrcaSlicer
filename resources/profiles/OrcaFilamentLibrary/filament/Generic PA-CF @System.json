@@ -9,6 +9,5 @@
     "instantiation": "true",
     "filament_type": [
         "PA-CF"
-    ],
-    "compatible_printers": []
+    ]
 }

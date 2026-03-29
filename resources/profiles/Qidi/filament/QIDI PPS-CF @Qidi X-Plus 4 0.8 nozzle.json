@@ -41,8 +41,5 @@
     ],
     "nozzle_temperature_range_low": [
         "300"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.8 nozzle"
     ]
 }

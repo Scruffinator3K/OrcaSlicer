@@ -47,8 +47,5 @@
     ],
     "enable_pressure_advance": [
         "1"
-    ],
-    "compatible_printers": [
-        "Qidi Q1 Pro 0.4 nozzle"
     ]
 }

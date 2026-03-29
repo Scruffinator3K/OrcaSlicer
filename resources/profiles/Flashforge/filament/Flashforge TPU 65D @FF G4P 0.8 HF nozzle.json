@@ -52,9 +52,6 @@
     "filament_type": [
         "TPU"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.8 HF nozzle"
-    ],
     "hot_plate_temp": [
         "50"
     ],

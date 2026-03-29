@@ -44,11 +44,5 @@
     ],
     "filament_start_gcode": [
         "; filament start gcode\n"
-    ],
-    "compatible_printers": [
-        "LONGER LK10 (0.2 nozzle)",
-        "LONGER LK10 (0.4 nozzle)",
-        "LONGER LK10 (0.6 nozzle)",
-        "LONGER LK10 (0.8 nozzle)"
     ]
 }

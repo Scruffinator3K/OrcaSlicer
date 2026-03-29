@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "PolyTerra Dual PLA @0.2 nozzle",
+  "setting_id": "1258531391",
+  "inherits": "PolyTerra PLA @0.2 nozzle"
+}

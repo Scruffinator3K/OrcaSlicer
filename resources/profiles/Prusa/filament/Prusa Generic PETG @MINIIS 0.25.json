@@ -64,8 +64,5 @@
     ],
     "filament_retraction_minimum_travel": [
         "1"
-    ],
-    "compatible_printers": [
-        "Prusa MINIIS 0.25 nozzle"
     ]
 }

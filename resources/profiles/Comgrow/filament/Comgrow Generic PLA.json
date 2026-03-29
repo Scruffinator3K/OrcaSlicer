@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Comgrow Generic PLA",
     "inherits": "fdm_filament_pla",
@@ -17,10 +17,5 @@
     ],
     "slow_down_layer_time": [
         "8"
-    ],
-    "compatible_printers": [
-        "Comgrow T500 0.4 nozzle",
-        "Comgrow T500 0.6 nozzle",
-        "Comgrow T500 0.8 nozzle"
     ]
 }

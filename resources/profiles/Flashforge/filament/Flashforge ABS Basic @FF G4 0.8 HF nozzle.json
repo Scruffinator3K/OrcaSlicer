@@ -58,9 +58,6 @@
     "filament_start_gcode": [
         "; filament start gcode\n;right_extruder_material:ABS"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 0.8 HF nozzle"
-    ],
     "hot_plate_temp": [
         "115"
     ],

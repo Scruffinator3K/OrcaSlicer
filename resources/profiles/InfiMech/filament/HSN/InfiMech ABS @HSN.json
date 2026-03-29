@@ -20,8 +20,5 @@
     ],
     "filament_retraction_length": [
         "0.8"
-    ],
-    "compatible_printers": [
-        "InfiMech TX HSN 0.4 nozzle"
     ]
 }

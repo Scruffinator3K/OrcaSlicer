@@ -4,6 +4,5 @@
     "inherits": "Elegoo PETG Pro @base",
     "from": "system",
     "setting_id": "OGFSE02_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

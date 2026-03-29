@@ -4,11 +4,5 @@
     "inherits": "fdm_filament_pps",
     "from": "system",
     "filament_id": "GFT97_01",
-    "instantiation": "true",
-    "compatible_printers": [
-        "Tiertime UP300 HS 0.4 nozzle",
-        "Tiertime UP600 HS 0.4 nozzle",
-        "Tiertime UP600 HS 0.6 nozzle",
-        "Tiertime UP600 HS 0.8 nozzle"
-    ]
+    "instantiation": "true"
 }

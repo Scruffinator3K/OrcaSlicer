@@ -8,8 +8,5 @@
     "filament_max_volumetric_speed": [
         "1.6",
         "1.6"
-    ],
-    "compatible_printers": [
-        "Bambu Lab P1P 0.2 nozzle"
     ]
 }

@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker J1 PLA-CF @0.8 nozzle",
+    "inherits": "Snapmaker J1 PLA-CF @base",
+    "from": "system",
+    "setting_id": "2684050537",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "12.8"
+    ]
+}

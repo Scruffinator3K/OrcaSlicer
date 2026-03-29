@@ -23,8 +23,5 @@
     ],
     "filament_max_volumetric_speed": [
         "11"
-    ],
-    "compatible_printers": [
-        "Prusa MK3.5 0.8 nozzle"
     ]
 }

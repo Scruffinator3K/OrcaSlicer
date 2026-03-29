@@ -25,10 +25,5 @@
     ],
     "nozzle_temperature_initial_layer": [
         "250"
-    ],
-    "compatible_printers": [
-        "Elegoo Centauri Carbon 2 0.4 nozzle",
-        "Elegoo Centauri Carbon 2 0.6 nozzle",
-        "Elegoo Centauri Carbon 2 0.8 nozzle"
     ]
 }

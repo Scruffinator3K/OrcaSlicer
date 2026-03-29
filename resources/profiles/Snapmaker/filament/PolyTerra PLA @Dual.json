@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "PolyTerra PLA @Dual",
+  "setting_id": "1258005940",
+  "inherits": "PolyTerra PLA @base"
+}

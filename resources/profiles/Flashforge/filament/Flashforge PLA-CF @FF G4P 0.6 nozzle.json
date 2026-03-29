@@ -52,9 +52,6 @@
     "filament_start_gcode": [
         "; filament start gcode\n;right_extruder_material:PLA"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.6 nozzle"
-    ],
     "hot_plate_temp": [
         "55"
     ],

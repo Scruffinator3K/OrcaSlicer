@@ -23,13 +23,5 @@
     ],
     "filament_multitool_ramming_flow": [
         "2.5"
-    ],
-    "compatible_printers": [
-        "Prusa XL 5T 0.25 nozzle",
-        "Prusa XL 5T 0.3 nozzle",
-        "Prusa XL 5T 0.4 nozzle",
-        "Prusa XL 5T 0.5 nozzle",
-        "Prusa XL 5T 0.6 nozzle",
-        "Prusa XL 5T 0.8 nozzle"
     ]
 }

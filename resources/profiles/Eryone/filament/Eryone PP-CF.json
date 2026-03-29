@@ -6,9 +6,6 @@
     "setting_id": "EFSA33",
     "filament_id": "EFL33",
     "instantiation": "true",
-    "compatible_printers": [
-        "Thinker X400 0.4 nozzle"
-    ],
     "fan_max_speed": [
         "35"
     ],

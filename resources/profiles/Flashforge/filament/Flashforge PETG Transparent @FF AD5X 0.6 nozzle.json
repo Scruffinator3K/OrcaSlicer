@@ -32,9 +32,6 @@
     "filament_settings_id": [
         "Flashforge PETG Transparent @FF AD5X 0.6 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.6 nozzle"
-    ],
     "hot_plate_temp": [
         "75"
     ],

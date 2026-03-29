@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA Metal @Dual 0.2 nozzle",
+  "setting_id": "922702789",
+  "inherits": "Snapmaker PLA Metal @Dual base",
+  "filament_max_volumetric_speed": [
+    "2"
+  ]
+}

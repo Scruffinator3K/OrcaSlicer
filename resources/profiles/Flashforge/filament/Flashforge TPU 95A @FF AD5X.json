@@ -26,9 +26,6 @@
     "filament_settings_id": [
         "Flashforge TPU 95A @FF AD5X"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.4 nozzle"
-    ],
     "slow_down_layer_time": [
         "12"
     ],

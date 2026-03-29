@@ -6,7 +6,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "fdm_filament_pa",
-	"filament_flow_ratio": [
+    "filament_flow_ratio": [
         "1.00"
     ],
     "filament_type": [
@@ -15,11 +15,11 @@
     "filament_density": [
         "1.29"
     ],
-	"nozzle_temperature_initial_layer": [
-	  "320"
-	],
+    "nozzle_temperature_initial_layer": [
+        "320"
+    ],
     "nozzle_temperature": [
-      "320"
+        "320"
     ],
     "hot_plate_temp": [
         "90"
@@ -34,7 +34,7 @@
         "0"
     ],
     "filament_max_volumetric_speed": [
-      "25"
+        "25"
     ],
     "nozzle_temperature_range_high": [
         "350"
@@ -44,22 +44,5 @@
     ],
     "temperature_vitrification": [
         "98"
-    ],
-    "compatible_printers": [
-	  "EXO42 Performance (0.4 nozzle)",
-	  "EXO65 Performance (0.4 nozzle)",
-	  "EXO65 Performance (0.6 nozzle)",
-	  "EXO65 Performance (0.8 nozzle)",
-	  "SH65 Performance (0.4 nozzle)",
-	  "EXO42 IDRE (0.4 nozzle)",
-	  "EXO42 IDRE COPY MODE (0.4 nozzle)",
-	  "EXO42 IDRE MIRROR MODE (0.4 nozzle)",
-	  "EXO65 IDRE (0.4 nozzle)",
-	  "EXO65 IDRE COPY MODE (0.4 nozzle)",
-	  "EXO65 IDRE MIRROR MODE (0.4 nozzle)",
-	  "SH65 IDRE (0.4 nozzle)",
-	  "SH65 IDRE COPY MODE (0.4 nozzle)",
-	  "SH65 IDRE MIRROR MODE (0.4 nozzle)",
-	  "VS30SC2 Performance (0.4 nozzle)"
     ]
 }

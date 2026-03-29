@@ -20,8 +20,5 @@
     ],
     "pressure_advance": [
         "0.02"
-    ],
-    "compatible_printers": [
-        "FlyingBear Ghost7 0.4 nozzle"
     ]
 }

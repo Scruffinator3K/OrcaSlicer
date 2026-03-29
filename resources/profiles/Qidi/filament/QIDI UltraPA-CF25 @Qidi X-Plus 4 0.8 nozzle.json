@@ -29,8 +29,5 @@
     ],
     "slow_down_min_speed": [
         "20"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.8 nozzle"
     ]
 }

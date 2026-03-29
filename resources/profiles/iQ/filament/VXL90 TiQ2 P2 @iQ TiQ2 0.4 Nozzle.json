@@ -12,9 +12,6 @@
     "filament_vendor": [
         "iQ Materials"
     ],
-    "compatible_printers": [
-        "iQ TiQ2 0.4 Nozzle"
-    ],
     "filament_diameter": [
         "1.75"
     ],

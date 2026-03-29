@@ -17,8 +17,5 @@
     ],
     "nozzle_temperature": [
         "220"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.2 nozzle"
     ]
 }

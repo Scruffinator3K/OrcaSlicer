@@ -5,6 +5,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "QIDI TPU 95A-HF@Q2C-Series",
-    "nozzle_temperature": ["220"],
-	"compatible_printers": ["Qidi Q2C 0.8 nozzle"]
+    "nozzle_temperature": [
+        "220"
+    ]
 }

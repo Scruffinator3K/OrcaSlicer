@@ -32,9 +32,5 @@
     ],
     "nozzle_temperature_initial_layer": [
         "190"
-    ],
-    "compatible_printers": [
-        "Afinia H400 Pro 0.4 nozzle",
-        "Afinia H400 Pro 0.6 nozzle"
     ]
 }

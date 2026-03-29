@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker ASA @U1",
+    "inherits": "Snapmaker ASA @U1 base",
+    "from": "system",
+    "setting_id": "25418661980",
+    "instantiation": "true"
+}

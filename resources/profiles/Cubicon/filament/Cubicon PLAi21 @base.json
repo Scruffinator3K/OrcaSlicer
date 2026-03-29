@@ -4,10 +4,6 @@
     "inherits": "Cubicon PLA @base",
     "filament_id": "P510cfa2",
     "instantiation": "true",
-    "compatible_printers": [
-        "Cubicon xCeler-I 0.4 nozzle",
-        "Cubicon xCeler-Plus 0.4 nozzle"
-    ],
     "default_filament_colour": "",
     "filament_settings_id": [
         "Cubicon PLAi21 @base"

@@ -32,10 +32,5 @@
     ],
     "filament_type": [
         "PETG"
-    ],
-    "compatible_printers": [
-        "Peopoly Magneto X 0.4 nozzle",
-        "Peopoly Magneto X 0.6 nozzle",
-        "Peopoly Magneto X 0.8 nozzle"
     ]
 }

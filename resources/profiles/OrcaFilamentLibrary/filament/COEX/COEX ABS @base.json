@@ -89,8 +89,6 @@
     "pressure_advance": [
         "0.04"
     ],
-    "compatible_printers": [],
-    "compatible_printers_condition": "",
     "compatible_prints": [],
     "compatible_prints_condition": ""
 }

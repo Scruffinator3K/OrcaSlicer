@@ -23,9 +23,5 @@
     ],
     "nozzle_temperature_initial_layer": [
         "220"
-    ],
-    "compatible_printers": [
-        "SecKit SK-Tank 0.4 nozzle",
-        "SecKit Go3 0.4 nozzle"
     ]
 }

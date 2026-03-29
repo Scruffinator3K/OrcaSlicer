@@ -13,8 +13,5 @@
     ],
     "filament_max_volumetric_speed": [
         "2"
-    ],
-    "compatible_printers": [
-        "Qidi Q2 0.2 nozzle"
     ]
 }

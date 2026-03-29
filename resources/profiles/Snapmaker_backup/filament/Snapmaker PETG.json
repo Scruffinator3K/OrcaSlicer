@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker PETG",
+    "inherits": "Snapmaker PETG @base",
+    "from": "system",
+    "setting_id": "67598679",
+    "instantiation": "true"
+}

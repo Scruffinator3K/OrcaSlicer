@@ -28,9 +28,6 @@
     "filament_start_gcode": [
         "; filament start gcode "
     ],
-    "compatible_printers": [
-        "Artillery M1 Pro 0.4 nozzle"
-    ],
     "filament_retraction_length": [
         "0.8"
     ],

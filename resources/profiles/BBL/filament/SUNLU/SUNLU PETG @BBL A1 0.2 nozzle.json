@@ -10,8 +10,5 @@
     ],
     "filament_max_volumetric_speed": [
         "1"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.2 nozzle"
     ]
 }

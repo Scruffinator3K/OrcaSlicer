@@ -7,8 +7,5 @@
     "instantiation": "true",
     "pressure_advance": [
         "0.038"
-    ],
-    "compatible_printers": [
-        "Qidi Q2 0.4 nozzle"
     ]
 }

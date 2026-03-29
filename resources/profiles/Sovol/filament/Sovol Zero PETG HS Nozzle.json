@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol Zero PETG HS Nozzle",
     "inherits": "Generic PETG @System",
@@ -70,8 +70,5 @@
     ],
     "activate_air_filtration": "1",
     "during_print_exhaust_fan_speed": "50",
-    "complete_print_exhaust_fan_speed": "50",
-    "compatible_printers": [
-        "Sovol Zero 0.4 nozzle"
-    ]
+    "complete_print_exhaust_fan_speed": "50"
 }

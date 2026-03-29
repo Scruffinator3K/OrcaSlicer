@@ -34,9 +34,6 @@
     "filament_type": [
         "PETG-CF"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 0.4 nozzle"
-    ],
     "hot_plate_temp": [
         "80"
     ],

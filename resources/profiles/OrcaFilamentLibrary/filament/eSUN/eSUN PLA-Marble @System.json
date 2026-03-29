@@ -4,6 +4,5 @@
     "inherits": "eSUN PLA-Marble @base",
     "from": "system",
     "setting_id": "OGFSL06_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

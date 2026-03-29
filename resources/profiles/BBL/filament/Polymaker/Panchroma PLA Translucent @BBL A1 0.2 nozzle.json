@@ -5,9 +5,6 @@
     "from": "system",
     "setting_id": "GFSPM006_01",
     "instantiation": "true",
-    "compatible_printers": [
-        "Bambu Lab A1 0.2 nozzle"
-    ],
     "fan_cooling_layer_time": [
         "100"
     ],

@@ -38,9 +38,5 @@
     ],
     "filament_start_gcode": [
         "; filament start gcode\n"
-    ],
-    "compatible_printers": [
-        "Construct 1 0.4 nozzle",
-        "Construct 1 XL 0.6 nozzle"
     ]
 }

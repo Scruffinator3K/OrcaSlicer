@@ -5,8 +5,5 @@
     "from": "system",
     "setting_id": "GFSA04",
     "filament_id": "Generic ABS @MK4S 0.8",
-    "instantiation": "true",
-    "compatible_printers": [
-        "Prusa MK4S 0.8 nozzle"
-    ]
+    "instantiation": "true"
 }

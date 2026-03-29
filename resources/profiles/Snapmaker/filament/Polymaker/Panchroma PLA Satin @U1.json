@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Panchroma PLA Satin @U1",
     "renamed_from": "Panchroma PLA Stain @U1",
@@ -6,9 +6,6 @@
     "from": "system",
     "setting_id": "GFSPM005_00",
     "instantiation": "true",
-    "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
-    ],
     "fan_max_speed": [
         "100"
     ],

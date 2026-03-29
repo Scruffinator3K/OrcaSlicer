@@ -29,9 +29,6 @@
     "filament_settings_id": [
         "Flashforge PLA Metal @FF AD5X 0.25 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.25 nozzle"
-    ],
     "hot_plate_temp": [
         "60"
     ],

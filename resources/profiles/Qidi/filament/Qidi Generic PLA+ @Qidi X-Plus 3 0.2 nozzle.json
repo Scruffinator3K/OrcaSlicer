@@ -20,8 +20,5 @@
     ],
     "filament_max_volumetric_speed": [
         "2"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 3 0.2 nozzle"
     ]
 }

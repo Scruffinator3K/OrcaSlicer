@@ -149,9 +149,6 @@
         "0 0 0 0 0 0",
         "0 0 0 0 0 0"
     ],
-    "compatible_printers": [
-        "Bambu Lab H2D 0.4 nozzle"
-    ],
     "filament_start_gcode": [
         "; filament start gcode\n"
     ],

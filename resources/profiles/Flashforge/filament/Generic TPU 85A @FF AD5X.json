@@ -38,9 +38,6 @@
     "filament_wipe_distance": [
         "2.5"
     ],
-    "compatible_printers": [
-        "Flashforge AD5X 0.4 nozzle"
-    ],
     "pressure_advance": [
         "0.04"
     ],

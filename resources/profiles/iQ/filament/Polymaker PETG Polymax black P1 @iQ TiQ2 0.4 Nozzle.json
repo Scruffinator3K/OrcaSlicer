@@ -30,10 +30,6 @@
     "chamber_temperature": [
         "0"
     ],
-    "compatible_printers": [
-        "iQ TiQ2 0.4 Nozzle"
-    ],
-    "compatible_printers_condition": "",
     "compatible_prints": [
         "0.20mm Standard @iQ TiQ2 P1 - PETG Polymax Polymaker (0.4 Nozzle)"
     ],

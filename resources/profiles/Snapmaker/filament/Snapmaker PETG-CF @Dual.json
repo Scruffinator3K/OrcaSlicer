@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PETG-CF @Dual",
+  "setting_id": "950459082",
+  "inherits": "Snapmaker PETG-CF @Dual base"
+}

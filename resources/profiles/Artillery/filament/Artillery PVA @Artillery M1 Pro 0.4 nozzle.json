@@ -52,9 +52,6 @@
     "slow_down_layer_time": [
         "7"
     ],
-    "compatible_printers": [
-        "Artillery M1 Pro 0.4 nozzle"
-    ],
     "filament_retraction_length": [
         "1.3"
     ],

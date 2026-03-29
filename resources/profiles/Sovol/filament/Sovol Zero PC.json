@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol Zero PC",
     "inherits": "Generic PC @System",
@@ -11,9 +11,6 @@
     ],
     "filament_max_volumetric_speed": [
         "21"
-    ],
-    "compatible_printers": [
-        "Sovol Zero 0.4 nozzle"
     ],
     "nozzle_temperature_initial_layer": [
         "290"

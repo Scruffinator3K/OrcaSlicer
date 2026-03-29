@@ -31,9 +31,6 @@
     "filament_settings_id": [
         "Flashforge TPU 95A @FF G4P"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.4 nozzle"
-    ],
     "nozzle_temperature": [
         "220"
     ],

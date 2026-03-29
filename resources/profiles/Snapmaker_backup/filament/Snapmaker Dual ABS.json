@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual ABS",
+    "inherits": "Snapmaker Dual ABS @base",
+    "from": "system",
+    "setting_id": "937533070",
+    "instantiation": "true"
+}

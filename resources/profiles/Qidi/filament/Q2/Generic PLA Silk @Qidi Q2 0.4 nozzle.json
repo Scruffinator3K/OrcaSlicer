@@ -4,8 +4,5 @@
     "inherits": "Generic PLA Silk@Q2-Series",
     "from": "system",
     "setting_id": "GFSL99_01",
-    "instantiation": "true",
-    "compatible_printers": [
-        "Qidi Q2 0.4 nozzle"
-    ]
+    "instantiation": "true"
 }

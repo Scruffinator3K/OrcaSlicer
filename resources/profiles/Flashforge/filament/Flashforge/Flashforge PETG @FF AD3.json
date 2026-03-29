@@ -83,9 +83,5 @@
     ],
     "overhang_fan_threshold": [
         "25%"
-    ],
-    "compatible_printers": [
-        "Flashforge Adventurer 3 Series 0.4 Nozzle",
-        "Flashforge Adventurer 3 Series 0.6 Nozzle"
     ]
 }

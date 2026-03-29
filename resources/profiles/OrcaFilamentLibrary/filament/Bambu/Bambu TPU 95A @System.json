@@ -7,6 +7,5 @@
     "instantiation": "true",
     "filament_max_volumetric_speed": [
         "3.6"
-    ],
-    "compatible_printers": []
+    ]
 }

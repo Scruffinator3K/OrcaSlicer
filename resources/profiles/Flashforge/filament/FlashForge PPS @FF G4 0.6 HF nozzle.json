@@ -64,9 +64,6 @@
     "filament_type": [
         "PPS"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 0.6 HF nozzle"
-    ],
     "hot_plate_temp": [
         "110"
     ],

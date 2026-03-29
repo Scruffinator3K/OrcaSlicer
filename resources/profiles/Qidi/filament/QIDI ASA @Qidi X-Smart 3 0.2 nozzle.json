@@ -20,8 +20,5 @@
     ],
     "enable_volume_fan": [
         "40"
-    ],
-    "compatible_printers": [
-        "Qidi X-Smart 3 0.2 nozzle"
     ]
 }

@@ -4,6 +4,5 @@
     "name": "QIDI ASA @Qidi X-Max 4 0.4 nozzle",
     "from": "system",
     "instantiation": "true",
-    "inherits": "QIDI ASA@X-Max 4-Series",
-	"compatible_printers": ["Qidi X-Max 4 0.4 nozzle"]
+    "inherits": "QIDI ASA@X-Max 4-Series"
 }

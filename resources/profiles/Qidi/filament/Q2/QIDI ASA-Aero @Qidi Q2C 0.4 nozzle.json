@@ -4,6 +4,5 @@
     "name": "QIDI ASA-Aero @Qidi Q2C 0.4 nozzle",
     "from": "system",
     "instantiation": "true",
-    "inherits": "QIDI ASA-Aero@Q2C-Series",
-	"compatible_printers": ["Qidi Q2C 0.4 nozzle"]
+    "inherits": "QIDI ASA-Aero@Q2C-Series"
 }

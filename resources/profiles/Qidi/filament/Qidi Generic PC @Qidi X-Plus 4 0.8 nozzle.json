@@ -14,8 +14,5 @@
     ],
     "filament_max_volumetric_speed": [
         "10"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.8 nozzle"
     ]
 }

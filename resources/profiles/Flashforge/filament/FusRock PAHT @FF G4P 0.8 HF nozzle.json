@@ -34,9 +34,6 @@
     "filament_start_gcode": [
         "; filament start gcode\n;right_extruder_material:PA"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.8 HF nozzle"
-    ],
     "overhang_fan_speed": [
         "50"
     ],

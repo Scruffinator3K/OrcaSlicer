@@ -43,9 +43,6 @@
     "filament_type": [
         "PA"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 0.8 HF nozzle"
-    ],
     "hot_plate_temp": [
         "55"
     ],

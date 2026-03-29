@@ -17,11 +17,5 @@
     ],
     "slow_down_layer_time": [
         "8"
-    ],
-    "compatible_printers": [
-        "LONGER LK10 (0.2 nozzle)",
-        "LONGER LK10 (0.4 nozzle)",
-        "LONGER LK10 (0.6 nozzle)",
-        "LONGER LK10 (0.8 nozzle)"
     ]
 }

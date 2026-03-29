@@ -46,9 +46,5 @@
     ],
     "pre_start_fan_time": [
         "0"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.8 nozzle",
-        "Bambu Lab A1 0.6 nozzle"
     ]
 }

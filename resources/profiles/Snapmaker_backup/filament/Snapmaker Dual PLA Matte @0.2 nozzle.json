@@ -1,0 +1,11 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual PLA Matte @0.2 nozzle",
+    "inherits": "Snapmaker Dual PLA Matte @base",
+    "from": "system",
+    "setting_id": "2269792171",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "2"
+    ]
+}

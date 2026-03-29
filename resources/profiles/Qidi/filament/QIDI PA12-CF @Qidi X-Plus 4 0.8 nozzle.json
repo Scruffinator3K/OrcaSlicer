@@ -35,8 +35,5 @@
     ],
     "slow_down_layer_time": [
         "5"
-    ],
-    "compatible_printers": [
-        "Qidi X-Plus 4 0.8 nozzle"
     ]
 }

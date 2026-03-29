@@ -15,10 +15,6 @@
     "close_fan_the_first_x_layers": [
         "1"
     ],
-    "compatible_printers": [
-        "Flashforge Adventurer 4 Series HS Nozzle"
-    ],
-    "compatible_printers_condition": "",
     "compatible_prints": [],
     "compatible_prints_condition": "",
     "cool_plate_temp": [

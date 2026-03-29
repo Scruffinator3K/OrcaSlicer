@@ -47,8 +47,5 @@
     ],
     "pressure_advance": [
         "0.084"
-    ],
-    "compatible_printers": [
-        "InfiMech TX HSN 0.4 nozzle"
     ]
 }

@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker TPU @U1",
+    "inherits": "Snapmaker TPU @U1 base",
+    "from": "system",
+    "setting_id": "31642856830",
+    "instantiation": "true"
+}

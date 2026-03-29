@@ -4,6 +4,5 @@
     "inherits": "Bambu TPU 95A HF @base",
     "from": "system",
     "setting_id": "OGFSU00_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

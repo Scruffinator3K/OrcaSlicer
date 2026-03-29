@@ -6,9 +6,6 @@
     "setting_id": "EFSA11",
     "filament_id": "EFL81",
     "instantiation": "true",
-    "compatible_printers": [
-        "Thinker X400 0.4 nozzle"
-    ],
     "filament_end_gcode": [
         "; filament end gcode \nSET_FAN_SPEED FAN=filter_fan SPEED=0"
     ],

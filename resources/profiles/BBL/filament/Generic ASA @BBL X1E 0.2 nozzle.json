@@ -112,8 +112,5 @@
     "volumetric_speed_coefficients": [
         "0 0 0 0 0 0",
         "0 0 0 0 0 0"
-    ],
-    "compatible_printers": [
-        "Bambu Lab X1E 0.2 nozzle"
     ]
 }

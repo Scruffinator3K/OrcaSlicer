@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "PolyLite PLA",
+  "setting_id": "599651858",
+  "inherits": "PolyLite PLA @base"
+}

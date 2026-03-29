@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "PolyLite PETG @Snapmaker U1",
     "from": "system",
@@ -107,9 +107,6 @@
         "70"
     ],
     "setting_id": "PMPE04_U1",
-    "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
-    ],
     "pressure_advance": [
         "0.05"
     ],

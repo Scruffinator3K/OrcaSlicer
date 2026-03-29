@@ -16,8 +16,5 @@
     ],
     "pressure_advance": [
         "0.19"
-    ],
-    "compatible_printers": [
-        "Prusa MINIIS 0.4 nozzle"
     ]
 }

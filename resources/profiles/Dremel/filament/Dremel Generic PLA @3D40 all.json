@@ -31,8 +31,5 @@
     ],
     "nozzle_temperature_range_high": [
         "230"
-    ],
-    "compatible_printers": [
-        "Dremel 3D40 0.4 nozzle"
     ]
 }

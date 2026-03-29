@@ -4,6 +4,5 @@
     "inherits": "Fiberon PET-CF @base",
     "from": "system",
     "setting_id": "OGFSL54_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

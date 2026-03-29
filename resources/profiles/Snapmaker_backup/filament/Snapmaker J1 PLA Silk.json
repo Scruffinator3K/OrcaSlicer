@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker J1 PLA Silk",
+    "inherits": "Snapmaker J1 PLA Silk @base",
+    "from": "system",
+    "setting_id": "155396375",
+    "instantiation": "true"
+}

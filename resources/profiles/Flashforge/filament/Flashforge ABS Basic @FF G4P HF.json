@@ -52,9 +52,6 @@
     "filament_unloading_speed_start": [
         "100"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.4 HF nozzle"
-    ],
     "hot_plate_temp": [
         "100"
     ],

@@ -3,9 +3,6 @@
     "name": "Eryone Standard PLA",
     "from": "system",
     "instantiation": "false",
-    "compatible_printers": [
-        "Thinker X400 0.4 nozzle"
-    ],
     "activate_air_filtration": [
         "0"
     ],
@@ -21,7 +18,6 @@
     "close_fan_the_first_x_layers": [
         "1"
     ],
-    "compatible_printers_condition": "",
     "compatible_prints": [],
     "compatible_prints_condition": "",
     "complete_print_exhaust_fan_speed": [

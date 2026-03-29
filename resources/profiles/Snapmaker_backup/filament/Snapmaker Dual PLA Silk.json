@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker Dual PLA Silk",
+    "inherits": "Snapmaker Dual PLA Silk @base",
+    "from": "system",
+    "setting_id": "1328250686",
+    "instantiation": "true"
+}

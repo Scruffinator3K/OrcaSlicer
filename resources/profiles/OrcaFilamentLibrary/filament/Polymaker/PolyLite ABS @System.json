@@ -4,6 +4,5 @@
     "inherits": "PolyLite ABS @base",
     "from": "system",
     "setting_id": "OGFSB60_00",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

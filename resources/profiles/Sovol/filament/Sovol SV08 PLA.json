@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol SV08 PLA",
     "inherits": "Generic PLA @System",
@@ -11,11 +11,6 @@
     ],
     "filament_max_volumetric_speed": [
         "21"
-    ],
-    "compatible_printers": [
-        "Sovol SV08 0.4 nozzle",
-        "Sovol SV08 0.6 nozzle",
-        "Sovol SV08 0.8 nozzle"
     ],
     "nozzle_temperature_initial_layer": [
         "235"

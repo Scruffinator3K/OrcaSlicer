@@ -38,9 +38,5 @@
     ],
     "overhang_fan_speed": [
         "25"
-    ],
-    "compatible_printers": [
-        "SecKit SK-Tank 0.4 nozzle",
-        "SecKit Go3 0.4 nozzle"
     ]
 }

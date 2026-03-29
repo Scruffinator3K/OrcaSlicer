@@ -1,13 +1,10 @@
-{
+﻿{
     "type": "filament",
     "name": "Panchroma PLA Galaxy @U1",
     "inherits": "Panchroma PLA Galaxy @U1 base",
     "from": "system",
     "setting_id": "GFSPM007_00",
     "instantiation": "true",
-    "compatible_printers": [
-        "Snapmaker U1 (0.4 nozzle)"
-    ],
     "fan_max_speed": [
         "100"
     ],

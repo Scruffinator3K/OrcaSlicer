@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "PolyLite PLA @0.2 nozzle",
+  "setting_id": "1592803578",
+  "inherits": "PolyLite PLA @base",
+  "filament_max_volumetric_speed": [
+    "1.6"
+  ]
+}

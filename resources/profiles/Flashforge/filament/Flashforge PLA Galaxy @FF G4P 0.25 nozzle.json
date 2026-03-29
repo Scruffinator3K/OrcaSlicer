@@ -28,9 +28,6 @@
     "filament_settings_id": [
         "Flashforge PLA Galaxy @FF G4P 0.25 nozzle"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.25 nozzle"
-    ],
     "hot_plate_temp": [
         "55"
     ],

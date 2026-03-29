@@ -1,0 +1,11 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "PolyTerra PLA @0.2 nozzle",
+  "setting_id": "409934824",
+  "inherits": "PolyTerra PLA @base",
+  "filament_max_volumetric_speed": [
+    "1.4"
+  ]
+}

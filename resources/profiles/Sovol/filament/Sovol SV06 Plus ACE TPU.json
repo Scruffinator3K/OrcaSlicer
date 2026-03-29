@@ -1,4 +1,4 @@
-{
+﻿{
     "type": "filament",
     "name": "Sovol SV06 Plus ACE TPU",
     "inherits": "Generic TPU @System",
@@ -14,9 +14,6 @@
     ],
     "full_fan_speed_layer": [
         "3"
-    ],
-    "compatible_printers": [
-        "Sovol SV06 Plus ACE 0.4 nozzle"
     ],
     "fan_min_speed": [
         "100"

@@ -81,10 +81,6 @@
     "close_fan_the_first_x_layers": [
         "3"
     ],
-    "compatible_printers": [
-        "iQ TiQ2 0.4 Nozzle"
-    ],
-    "compatible_printers_condition": "",
     "compatible_prints_condition": "",
     "complete_print_exhaust_fan_speed": [
         "80"

@@ -5,6 +5,7 @@
     "from": "system",
     "instantiation": "true",
     "inherits": "Bambu PLA@Q2C-Series",
-    "pressure_advance": ["0.034"],
-	"compatible_printers": ["Qidi Q2C 0.4 nozzle"]
+    "pressure_advance": [
+        "0.034"
+    ]
 }

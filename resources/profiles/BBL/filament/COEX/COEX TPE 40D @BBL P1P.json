@@ -5,11 +5,6 @@
     "from": "system",
     "setting_id": "CX40DX05",
     "instantiation": "true",
-    "compatible_printers": [
-        "Bambu Lab P1P 0.4 nozzle",
-        "Bambu Lab P1P 0.6 nozzle",
-        "Bambu Lab P1P 0.8 nozzle"
-    ],
     "fan_max_speed": [
         "100"
     ],

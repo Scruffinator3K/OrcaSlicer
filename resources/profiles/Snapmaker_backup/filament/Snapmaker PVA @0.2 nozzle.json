@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker PVA @0.2 nozzle",
+    "inherits": "Snapmaker PVA @base",
+    "from": "system",
+    "setting_id": "1131479069",
+    "instantiation": "true"
+}

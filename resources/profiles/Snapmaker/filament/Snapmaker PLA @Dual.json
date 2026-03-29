@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PLA @Dual",
+  "setting_id": "1195313935",
+  "inherits": "Snapmaker PLA @Dual base"
+}

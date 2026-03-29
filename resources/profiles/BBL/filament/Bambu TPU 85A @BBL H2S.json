@@ -128,9 +128,6 @@
         "-72.1736 -8.8086 10.6201 29.6592 9.9286 -3.3920",
         "-72.1736 -8.8086 10.6201 29.6592 9.9286 -3.3920"
     ],
-    "compatible_printers": [
-        "Bambu Lab H2S 0.4 nozzle"
-    ],
     "filament_start_gcode": [
         "; filament start gcode\n"
     ],

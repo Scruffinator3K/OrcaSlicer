@@ -33,10 +33,6 @@
     "close_fan_the_first_x_layers": [
         "1000"
     ],
-    "compatible_printers": [
-        "iQ TiQ8 0.4 Nozzle"
-    ],
-    "compatible_printers_condition": "",
     "compatible_prints": [
         "0.20mm Standard @iQ TiQ8 P1 - ABS Natur Material4Print (0.4 Nozzle)"
     ],

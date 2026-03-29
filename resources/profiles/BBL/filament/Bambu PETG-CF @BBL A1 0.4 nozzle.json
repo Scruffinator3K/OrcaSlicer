@@ -25,8 +25,5 @@
     ],
     "overhang_fan_speed": [
         "100"
-    ],
-    "compatible_printers": [
-        "Bambu Lab A1 0.4 nozzle"
     ]
 }

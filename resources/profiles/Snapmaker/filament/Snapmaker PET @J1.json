@@ -1,0 +1,8 @@
+﻿{
+  "type": "filament",
+  "from": "system",
+  "instantiation": "true",
+  "name": "Snapmaker PET @J1",
+  "setting_id": "802807698",
+  "inherits": "Snapmaker PET @J1 base"
+}

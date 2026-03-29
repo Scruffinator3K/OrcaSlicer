@@ -4,6 +4,5 @@
     "inherits": "SUNLU PLA+ 2.0 @base",
     "from": "system",
     "setting_id": "OSNLS04",
-    "instantiation": "true",
-    "compatible_printers": []
+    "instantiation": "true"
 }

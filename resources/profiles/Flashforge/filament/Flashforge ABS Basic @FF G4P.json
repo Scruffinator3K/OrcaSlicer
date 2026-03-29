@@ -31,9 +31,6 @@
     "filament_settings_id": [
         "Flashforge ABS Basic @FF G4P"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.4 nozzle"
-    ],
     "hot_plate_temp": [
         "100"
     ],

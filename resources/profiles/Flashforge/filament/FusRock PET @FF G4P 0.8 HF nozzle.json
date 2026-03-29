@@ -34,9 +34,6 @@
     "filament_unload_time": [
         "29"
     ],
-    "compatible_printers": [
-        "Flashforge Guider4 Pro 0.8 HF nozzle"
-    ],
     "hot_plate_temp": [
         "80"
     ],

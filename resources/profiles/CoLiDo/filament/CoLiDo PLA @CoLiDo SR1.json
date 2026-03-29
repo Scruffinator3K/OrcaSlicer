@@ -9,9 +9,6 @@
     "filament_vendor": [
         "CoLiDo"
     ],
-    "compatible_printers": [
-        "CoLiDo SR1 0.4 nozzle"
-    ],
     "additional_cooling_fan_speed": [
         "100"
     ],

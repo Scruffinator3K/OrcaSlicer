@@ -1,0 +1,8 @@
+﻿{
+    "type": "filament",
+    "name": "Snapmaker PA-CF @U1",
+    "inherits": "Snapmaker PA-CF @U1 base",
+    "from": "system",
+    "setting_id": "27996657890",
+    "instantiation": "true"
+}
